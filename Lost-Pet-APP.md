@@ -125,4 +125,4 @@ Peticiones:
 
 		Errores:
 		Si el id de usuario no se encuentra -> error, id de usuario no encontrado
-		Si se envia sin id de usuario -> error, no se ha mandado id de usuario
+		Si se envía sin id de usuario -> error, no se ha mandado id de usuario
