@@ -115,10 +115,10 @@ Peticiones:
 		Ejemplo:
 		"jaac:1:lostpetinNY:images/img.jpg:5489496:5151558"
 
-		Donde el primer parámetro es el usuario, el segudo es el id del captgeo,nombre captgeo, imagen, latitud, longitud
+		Donde el primer parámetro es el usuario, el segundo es el id del captgeo,nombre captgeo, imagen, latitud, longitud
 
 		Errores:
-		Si se envia sin el body -> error, petición sin contenido
+		Si se envía sin el body -> error, petición sin contenido
 		Si se envia con el campo nombre en blanco -> error, no has enviado el nombre
 
 ********************************************************************************************************
@@ -127,3 +127,7 @@ Peticiones:
 		Errores:
 		Si el id de usuario no se encuentra -> error, id de usuario no encontrado
 		Si se envía sin id de usuario -> error, no se ha mandado id de usuario
+
+********************************************************************************************************
+Delete CaptGeos
+`              DELETE CaptGeos/{id} BAD_REQUEST Si el id no existe o OK`
