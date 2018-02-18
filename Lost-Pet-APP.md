@@ -129,5 +129,5 @@ Peticiones:
 		Si se envía sin id de usuario -> error, no se ha mandado id de usuario
 
 ********************************************************************************************************
-Delete CaptGeos
+## Borrar CaptGeos
 `              DELETE CaptGeos/{id} BAD_REQUEST Si el id no existe o OK`
