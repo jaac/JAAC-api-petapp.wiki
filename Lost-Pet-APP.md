@@ -10,6 +10,7 @@ Capturar imagen con cámara de móvil y localización con GPS
 
 	*Datos de captura "Capt-GEO" DE 0.. a M..{
 		Id
+                IdUser
 		Nombre por defecto o asignado
 		Img.jpg
 		Latitud:0000000z
